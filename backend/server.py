@@ -385,10 +385,17 @@ app.add_middleware(
     max_age=86400  # 24 hours
 )
 
+cors_origins = os.environ.get('CORS_ORIGINS', '*')
+if cors_origins == '*':
+    # For development, allow common localhost ports
+    cors_origins = ['http://localhost:3000', 'http://localhost:8001', 'https://campus-shield.preview.emergentagent.com']
+else:
+    cors_origins = cors_origins.split(',')
+
 app.add_middleware(
     CORSMiddleware,
     allow_credentials=True,
-    allow_origins=os.environ.get('CORS_ORIGINS', '*').split(','),
+    allow_origins=cors_origins,
     allow_methods=["*"],
     allow_headers=["*"],
 )
