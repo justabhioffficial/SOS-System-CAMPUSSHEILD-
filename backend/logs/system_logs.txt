@@ -17,3 +17,10 @@ AttributeError: module 'bcrypt' has no attribute '__about__'
 2026-02-28 11:06:07,423 - server - INFO - Admin logged in: admin@campussheild.com
 2026-02-28 11:06:07,505 - server - INFO - SOS triggered by Login Test User at (40.7128, -74.006)
 2026-02-28 11:06:07,589 - server - INFO - Simulated devices created for Login Test User
+2026-02-28 11:10:10,038 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/root/.venv/lib/python3.11/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-02-28 11:10:10,308 - server - INFO - User logged in: login_test_110606@test.com
