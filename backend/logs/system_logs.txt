@@ -33,3 +33,4 @@ Traceback (most recent call last):
               ^^^^^^^^^^^^^^^^^
 AttributeError: module 'bcrypt' has no attribute '__about__'
 2026-02-28 11:14:10,432 - server - INFO - New user registered: sarah@test.com
+2026-02-28 11:14:29,788 - server - INFO - New user registered: test123@example.com
