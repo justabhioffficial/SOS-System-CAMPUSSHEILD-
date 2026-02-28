@@ -38,3 +38,10 @@ AttributeError: module 'bcrypt' has no attribute '__about__'
 2026-02-28 11:18:54,676 - server - INFO - New user registered: singhisbling1257@gmail.com
 2026-02-28 11:19:17,695 - server - INFO - User logged in: singhisbling1257@gmail.com
 2026-02-28 11:24:06,754 - server - INFO - Admin logged in: admin@campussheild.com
+2026-02-28 11:26:37,071 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/root/.venv/lib/python3.11/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-02-28 11:26:37,325 - server - INFO - New user registered: maptest@test.com
