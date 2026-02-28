@@ -5,3 +5,15 @@ Traceback (most recent call last):
               ^^^^^^^^^^^^^^^^^
 AttributeError: module 'bcrypt' has no attribute '__about__'
 2026-02-28 11:03:30,534 - server - INFO - Admin account created
+2026-02-28 11:06:06,271 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/root/.venv/lib/python3.11/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-02-28 11:06:06,524 - server - INFO - New user registered: test_110606@test.com
+2026-02-28 11:06:06,818 - server - INFO - New user registered: login_test_110606@test.com
+2026-02-28 11:06:07,116 - server - INFO - User logged in: login_test_110606@test.com
+2026-02-28 11:06:07,423 - server - INFO - Admin logged in: admin@campussheild.com
+2026-02-28 11:06:07,505 - server - INFO - SOS triggered by Login Test User at (40.7128, -74.006)
+2026-02-28 11:06:07,589 - server - INFO - Simulated devices created for Login Test User
