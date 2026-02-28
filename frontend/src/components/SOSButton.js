@@ -8,7 +8,7 @@ const SOSButton = () => {
   const [isActive, setIsActive] = useState(false);
   const sirenRef = useRef(null);
 
-  const playS siren = () => {
+  const playSiren = () => {
     if (!sirenRef.current) {
       sirenRef.current = new Audio('/siren.mp3');
       sirenRef.current.loop = true;
