@@ -45,3 +45,4 @@ Traceback (most recent call last):
               ^^^^^^^^^^^^^^^^^
 AttributeError: module 'bcrypt' has no attribute '__about__'
 2026-02-28 11:26:37,325 - server - INFO - New user registered: maptest@test.com
+2026-02-28 11:29:11,732 - server - INFO - User logged in: singhisbling1257@gmail.com

@@ -87,6 +87,17 @@ const UserLogin = () => {
           </div>
 
           <div className="mt-4 text-center">
+            <Link 
+              to="/map-demo" 
+              className="inline-flex items-center gap-2 text-rose-600 font-semibold hover:underline mb-3"
+              data-testid="try-demo-link"
+            >
+              <MapPin className="w-4 h-4" />
+              Try Map Demo
+            </Link>
+          </div>
+
+          <div className="mt-2 text-center">
             <Link to="/admin/login" className="text-sm text-slate-500 hover:text-rose-600">
               Admin Login
             </Link>
