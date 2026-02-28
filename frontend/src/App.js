@@ -10,6 +10,7 @@ import AdminLogin from "./pages/AdminLogin";
 import UserDashboard from "./pages/UserDashboard";
 import AdminDashboard from "./pages/AdminDashboard";
 import MapPage from "./pages/MapPage";
+import MapDemo from "./pages/MapDemo";
 import SOSHistory from "./pages/SOSHistory";
 import DevicesPage from "./pages/DevicesPage";
 import AdminVideos from "./pages/AdminVideos";
