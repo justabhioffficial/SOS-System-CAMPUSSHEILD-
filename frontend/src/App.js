@@ -28,6 +28,7 @@ function App() {
           <Route path="/admin/login" element={<AdminLogin />} />
           <Route path="/dashboard" element={<UserDashboard />} />
           <Route path="/map" element={<MapPage />} />
+          <Route path="/map-demo" element={<MapDemo />} />
           <Route path="/history" element={<SOSHistory />} />
           <Route path="/devices" element={<DevicesPage />} />
           <Route path="/admin/dashboard" element={<AdminDashboard />} />
