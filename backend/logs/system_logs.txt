@@ -25,3 +25,4 @@ Traceback (most recent call last):
 AttributeError: module 'bcrypt' has no attribute '__about__'
 2026-02-28 11:10:10,308 - server - INFO - User logged in: login_test_110606@test.com
 2026-02-28 11:11:10,978 - server - INFO - New user registered: signup_test_user@test.com
+2026-02-28 11:11:34,412 - server - INFO - Admin logged in: admin@campussheild.com
